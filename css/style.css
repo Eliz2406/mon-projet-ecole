@@ -1,0 +1,333 @@
+body {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+    font-size: 15px;
+}
+
+.titre {
+    display: flex;
+    justify-content: center;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    height: 120px;
+    align-items: center;
+}
+
+header img {
+    height: 100px;
+}
+
+img {
+    filter: grayscale(1);
+    transition: all .3s ease-in-out;
+}
+
+img:hover {
+    filter: grayscale(0);
+}
+
+.catalogues {
+    text-align: left;
+}
+
+ul {
+    display: flex;
+    gap: 25px;
+}
+
+li {
+    list-style-type: none;
+}
+
+a:hover {
+    color: rgb(255, 0, 8);
+}
+
+a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    text-transform: capitalize;
+    font-weight: bold;
+    transition: all .3s;
+}
+
+.catalogues-menu {
+    position: relative;
+    padding: 0%;
+}
+
+.catalogues-menu:hover ul {
+    overflow: hidden;
+    flex-direction: column;
+    position: absolute;
+    display: flex;
+    transition: all 0.3s;
+    gap: 0;
+    padding: 5% 65%;
+    text-align: center;
+
+}
+
+.sub-catalogues-menu {
+    display: none;
+    position: absolute;
+}
+
+
+.catalogues-menu li:hover .sub-catalogues-menu {
+    display: block;
+}
+
+
+.catalogues li {
+    display: inline;
+    margin-right: 10px;
+}
+
+.section1 article h1 {
+    font-size: 20px;
+}
+
+.section1 article div h1,
+p {
+    text-align: center;
+}
+
+.section1 .sect1photo div img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.section1 .sect1photo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+
+.image-1 {
+    display: flex;
+    justify-content: center;
+}
+
+section,
+article {
+    margin: 50px 0;
+}
+
+.section2 .image-2 div img {
+    width: 200px;
+}
+
+
+.image-2 {
+    display: flex;
+    justify-content: space-evenly;
+    padding-left: 10%;
+}
+
+.image-2 .textmoi p {
+    padding: 30px 20px;
+
+}
+
+.section2 .image-2 .textmoi h1 {
+    text-align: center;
+    font-size: 20px;
+}
+
+.section7 article h1 {
+    text-align: center;
+    font-size: 20px;
+}
+
+
+.section3 .image-3 div img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.section3 .image-3 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.section3 h1 {
+    font-size: 20px;
+}
+
+footer article {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+footer {
+    background-color: lightgray;
+
+}
+
+.audios div {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.section4 article div img {
+    height: auto;
+    width: 300px;
+    object-fit: contain;
+}
+
+.section4 article {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 30px;
+    margin: 0 50px;
+}
+
+.section4 article h1,
+p {
+    text-align: center;
+    margin-top: 35px;
+    font-size: 20px;
+}
+
+
+
+.section5 article div img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    float: left;
+    padding-left: 10%;
+}
+
+.section5 article div h1,
+p {
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 0 10% 0 5%;
+    font-size: 20px;
+}
+
+.section6 article div img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    float: right;
+    padding-right: 10%;
+}
+
+.section6 article div h1,
+p {
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-right: 5%;
+    padding-left: 10%;
+    font-size: 20px;
+}
+
+.section6 article {
+    padding: 5px 0;
+}
+
+
+table {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0);
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #000000;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.closed {
+    color: red;
+}
+
+.video {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.video iframe {
+    width: 80%;
+    max-width: 560px;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+h2 {
+    text-align: center;
+
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #000000;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    float: right;
+}
+
+button:hover {
+    background-color: #000000;
+}
